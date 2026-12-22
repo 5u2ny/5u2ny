@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sunnysoni.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-sunnysoni.netlify.app-2563eb?style=flat-square"></a>
+  <a href="https://sunnysonimba.com/"><img src="https://img.shields.io/badge/Portfolio-sunnysonimba.com-2563eb?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/sunnysonimba/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:sunnysonimba26@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20me-ea4335?style=flat-square&logo=gmail&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Open%20to%20work-AI%20PM%20%2F%20Analytics%20%2F%20Automation%20%2F%20Agents-16a34a?style=flat-square">
@@ -49,7 +49,7 @@ Compares two prompt/model variants against a golden dataset and returns a leader
 category-level regression breakdown, and a decision memo with top risks and a recommended next
 action. Local, deterministic scoring — no paid APIs, no keys, no database.
 `Python · Streamlit · LLM evaluation · release discipline`
-&nbsp; → [**Read the case study**](https://sunnysoni.netlify.app/projects/evalforge)
+&nbsp; → [**Read the case study**](https://sunnysonimba.com/projects/evalforge)
 
 **[StudyDesk](https://github.com/5u2ny/studydesk-v2)** — *An assignment-first AI study workspace.*
 A local-first desktop app that turns "I have 8 tabs open to write one paper" into a single
@@ -57,14 +57,14 @@ workspace: three-panel assignment view, drag-to-cite from captured sources, a ST
 (calculator, formula book, similar-problem search), and one-click .docx export. Shipped as a
 tested MVP (400+ automated tests), built and reviewed across six incremental phases.
 `Electron · React · TypeScript · local-first AI · AI agents · product shipping`
-&nbsp; → [**Read the case study**](https://sunnysoni.netlify.app/projects/studydesk)
+&nbsp; → [**Read the case study**](https://sunnysonimba.com/projects/studydesk)
 
 **[Instacart Basket Analysis](https://github.com/5u2ny/instacart-basket-analysis)** — *Turning order data into restocking decisions.*
 SQL + Tableau + an interactive web dashboard analyzing Instacart order patterns to recommend
 smarter restocking, reorder timing, and inventory focus. The analyst muscle: from raw transactional
 data to a decision a category manager can act on.
 `SQL · Tableau · product analytics · dashboarding · data storytelling`
-&nbsp; → [**Read the case study**](https://sunnysoni.netlify.app/projects/instacart-basket-analysis)
+&nbsp; → [**Read the case study**](https://sunnysonimba.com/projects/instacart-basket-analysis)
 
 **[LinkedIn-Codex](https://github.com/5u2ny/linkedin-codex)** — *AI for the job search itself.*
 A Codex-native LinkedIn job-review and resume-tailoring dashboard — an applied AI-automation
@@ -169,7 +169,7 @@ operations dashboard.
 ### Currently
 
 **Open to AI Product Manager, Product / Data Analyst, AI Analyst, AI Solutions & Automation, and
-Strategy & Operations roles.** Available now. I am building and open-sourcing AI tools that show,
+Strategy & Operations roles.** I am building and open-sourcing AI tools that show,
 rather than claim, how I work.
 
 **The fastest way to evaluate me:** open [AI Automations n8n](https://github.com/5u2ny/ai-automations-n8n),
@@ -179,6 +179,6 @@ That is the mix I bring: automate the workflow, evaluate the AI, and explain the
 
 <p align="center">
   <a href="mailto:sunnysonimba26@gmail.com"><b>sunnysonimba26@gmail.com</b></a> &nbsp;·&nbsp;
-  <a href="https://sunnysoni.netlify.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://sunnysonimba.com/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/sunnysonimba/">LinkedIn</a>
 </p>
