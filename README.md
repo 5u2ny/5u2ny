@@ -71,73 +71,6 @@ A Codex-native LinkedIn job-review and resume-tailoring dashboard — an applied
 build that scopes a real workflow and wires an LLM into it end to end.
 `Python · AI automation · workflow tooling`
 
-**[Fraud Compliance Demo](https://github.com/5u2ny/fraud-compliance-demo)** — *FinTech risk command center.*
-An end-to-end fraud and compliance workflow: transaction replay, risk scoring, deterministic rules,
-sanctions/PEP screening, live WebSocket dashboard, SAR draft artifacts, and executive fintech risk
-metrics. Built to show how raw transaction activity becomes analyst queues, audit evidence, and
-business-facing operating metrics.
-`FinTech · fraud analytics · compliance workflow · FastAPI · Next.js`
-
-**[Healthcare Document Intelligence Hub](https://github.com/5u2ny/healthcare-doc-intelligence-hub)** — *HealthTech document triage from synthetic notes.*
-A PHI-safe document-intelligence pipeline for claims, prior authorization, care gaps, billing
-exceptions, and medication adherence. It extracts fields, classifies work, routes each item to an
-ops queue, scores urgency, and generates an executive dashboard from synthetic intake notes.
-`HealthTech · document intelligence · workflow automation · Python · analytics`
-
-**[SaaS RevOps Command Center](https://github.com/5u2ny/saas-revops-command-center)** — *Forecast risk, churn rescue, and next-best action.*
-A synthetic revenue-operations pipeline that joins CRM, product usage, support, and GTM activity
-signals into account health, churn risk, expansion readiness, forecast category, and next-best
-action. It generates account-level JSON outputs plus a board-ready dashboard.
-`SaaS · RevOps · GTM analytics · churn risk · Python · dashboarding`
-
-**[Retail Personalization Retention Engine](https://github.com/5u2ny/retail-personalization-retention-engine)** — *Customer lifecycle scoring and next-best offers.*
-A synthetic ecommerce growth pipeline that joins customer profiles, orders, engagement signals,
-loyalty tiers, and category affinity to score churn risk, label lifecycle stage, recommend
-personalized offers, and estimate incremental revenue.
-`Retail · ecommerce analytics · personalization · churn risk · Python · dashboarding`
-
-**[Supply Chain Risk Replenishment Engine](https://github.com/5u2ny/supply-chain-risk-replenishment-engine)** — *Stockout risk, supplier reliability, and reorder decisions.*
-A synthetic operations analytics pipeline that joins SKU inventory, demand forecasts, open purchase
-orders, and supplier performance to score stockout risk, recommend reorder quantities, flag supplier
-risk, and generate an executive replenishment dashboard.
-`Supply chain · logistics analytics · inventory risk · supplier reliability · Python · dashboarding`
-
-**[Cybersecurity GRC Alert Triage](https://github.com/5u2ny/cybersecurity-grc-alert-triage)** — *Incident priority, control mapping, and evidence gaps.*
-A synthetic security operations and GRC pipeline that joins alerts, asset criticality, MITRE tactics,
-controls, and evidence freshness to score incident risk, assign priority/SLA, map controls, and
-generate a CISO-ready dashboard.
-`Cybersecurity · GRC · SOC2 controls · MITRE mapping · Python · dashboarding`
-
-**[HR Recruiting Ops Copilot](https://github.com/5u2ny/hr-recruiting-ops-copilot)** — *Candidate matching, funnel health, and outreach priority.*
-A synthetic recruiting operations pipeline that joins jobs, candidate profiles, interview signals,
-and outreach history to score role fit, identify close-now candidates, flag offer/time-to-close
-risk, and generate a hiring dashboard.
-`HR ops · recruiting analytics · candidate matching · funnel health · Python · dashboarding`
-
-**[Marketing Growth Attribution Engine](https://github.com/5u2ny/marketing-growth-attribution-engine)** — *Attribution, budget moves, and lifecycle automation.*
-A synthetic Growth Ops pipeline that joins campaign spend, web events, CRM pipeline, lifecycle
-automation, and content assets to score attribution, recommend budget shifts, and generate a
-marketing performance dashboard.
-`Growth ops · marketing analytics · attribution · n8n automation · Python · dashboarding`
-
-**[EdTech Student Success Early Warning](https://github.com/5u2ny/edtech-student-success-early-warning)** — *Persistence risk, intervention routing, and advisor workload.*
-A synthetic student-success analytics pipeline that joins LMS activity, assessments, support
-signals, and intervention capacity to score persistence risk, route next-best interventions, and
-generate an education operations dashboard.
-`EdTech · student success · early warning · intervention analytics · Python · dashboarding`
-
-**[PropTech Portfolio Risk Optimizer](https://github.com/5u2ny/proptech-portfolio-risk-optimizer)** — *NOI, lease exposure, and asset-management decisions.*
-A synthetic real estate analytics pipeline that joins property, financial, lease, maintenance, and
-market data to score portfolio risk, recommend stabilization or sale-review actions, and generate
-an owner-facing dashboard.
-`PropTech · real estate analytics · NOI · lease risk · asset management · Python`
-
-**[InsurTech Claims Loss Ratio Copilot](https://github.com/5u2ny/insurtech-claims-loss-ratio-copilot)** — *Claims triage, reserve adequacy, and loss-ratio pressure.*
-A synthetic insurance analytics pipeline that joins policies, claims, vendor performance, and
-portfolio thresholds to route claim priority, flag reserve/fraud/cycle risk, and generate a claims
-operations dashboard.
-`InsurTech · claims analytics · loss ratio · reserve risk · fraud signals · Python`
-
 > More: an [interactive AI productivity course](https://github.com/5u2ny/antigravity-pm-course),
 > and [Lazy-docs](https://github.com/5u2ny/Lazy-docs), a collaborative editor built as an engineering take-home.
 
@@ -173,8 +106,8 @@ Strategy & Operations roles.** I am building and open-sourcing AI tools that sho
 rather than claim, how I work.
 
 **The fastest way to evaluate me:** open [AI Automations n8n](https://github.com/5u2ny/ai-automations-n8n),
-[EvalForge](https://github.com/5u2ny/evalforge), [Fraud Compliance Demo](https://github.com/5u2ny/fraud-compliance-demo),
-or [InsurTech Claims Loss Ratio Copilot](https://github.com/5u2ny/insurtech-claims-loss-ratio-copilot).
+[EvalForge](https://github.com/5u2ny/evalforge),
+or [Instacart Basket Analysis](https://github.com/5u2ny/instacart-basket-analysis).
 That is the mix I bring: automate the workflow, evaluate the AI, and explain the analytics.
 
 <p align="center">
